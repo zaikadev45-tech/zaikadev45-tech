@@ -1,5 +1,3 @@
-![banner](./banner.svg)
-
 # Hello, I'm zaikaDEV 👋
 
 > Systems Developer focused on low-level programming and open source contributions.
